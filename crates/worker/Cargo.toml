@@ -1,0 +1,9 @@
+[package]
+name = "te-optimizer-worker"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+optimizer-core.workspace = true
+optimizer-windows.workspace = true

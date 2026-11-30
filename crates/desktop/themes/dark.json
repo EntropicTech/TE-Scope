@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Dark",
+  "base": "dark",
+  "colors": {
+    "canvas": "#0D121C",
+    "sidebar": "#111824",
+    "surface": "#162030",
+    "border": "#314259",
+    "text": "#EAF1FB",
+    "muted": "#A5B6CD",
+    "accent": "#8AB8FF",
+    "success": "#85E4A8",
+    "warning": "#FFCB7A",
+    "issue": "#FF959E"
+  }
+}

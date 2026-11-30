@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Forest",
+  "base": "dark",
+  "colors": {
+    "canvas": "#101914",
+    "sidebar": "#132219",
+    "surface": "#1A2A22",
+    "border": "#3E5849",
+    "muted": "#B1C9B8",
+    "accent": "#A2E5BB"
+  }
+}

@@ -1,0 +1,68 @@
+[package]
+name = "optimizer-windows"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[features]
+appearance-events = ["dep:winit"]
+dism-lab = []
+driver-update-check = ["windows/Win32_System_UpdateAgent"]
+network-activity = [
+    "windows/Win32_NetworkManagement_WindowsFirewall",
+    "windows/Win32_System_Ole",
+    "windows-sys/Win32_Globalization",
+]
+
+[[example]]
+name = "dism_lab"
+required-features = ["dism-lab"]
+
+[dependencies]
+optimizer-core.workspace = true
+serde = { workspace = true, features = ["rc"] }
+time.workspace = true
+winit = { version = "0.30", default-features = false, optional = true }
+windows-sys = { version = "0.59", features = [
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Properties",
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Networking_WinSock",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Security_Cryptography",
+    "Win32_System_Com",
+    "Win32_System_EventLog",
+    "Win32_System_Diagnostics_Etw",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_IO",
+    "Win32_System_Ioctl",
+    "Win32_System_JobObjects",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Performance",
+    "Win32_System_Pipes",
+    "Win32_System_Power",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_RemoteDesktop",
+    "Win32_System_StationsAndDesktops",
+    "Win32_Storage_FileSystem",
+    "Win32_Storage_Packaging_Appx",
+    "Win32_System_WindowsProgramming",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_System_Time",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+windows = { version = "0.58", features = [
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_Com",
+    "Win32_System_TaskScheduler",
+    "Win32_System_Variant",
+] }

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Light",
+  "base": "light",
+  "colors": {
+    "canvas": "#F1F5FC",
+    "sidebar": "#E7EDF8",
+    "surface": "#FFFFFF",
+    "border": "#ABBBD1",
+    "text": "#172843",
+    "muted": "#465A75",
+    "accent": "#174488",
+    "success": "#126237",
+    "warning": "#774600",
+    "issue": "#9B233E"
+  }
+}

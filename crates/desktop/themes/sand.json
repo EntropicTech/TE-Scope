@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Sand",
+  "base": "light",
+  "colors": {
+    "canvas": "#F6F0E5",
+    "sidebar": "#EFE5D4",
+    "surface": "#FFF9EF",
+    "border": "#CCB99D",
+    "text": "#372B23",
+    "muted": "#61534A",
+    "accent": "#7B3F24"
+  }
+}

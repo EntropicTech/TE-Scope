@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Amethyst",
+  "base": "dark",
+  "colors": {
+    "canvas": "#161322",
+    "sidebar": "#1B172B",
+    "surface": "#211C33",
+    "border": "#493D64",
+    "text": "#F5EFFD",
+    "muted": "#BEB3D1",
+    "accent": "#CCAFFF"
+  }
+}
